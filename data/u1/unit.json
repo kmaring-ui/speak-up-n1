@@ -1,0 +1,35 @@
+{
+  "id": "u1",
+  "n": 1,
+  "title": "Nice to meet you!",
+  "characters": {
+    "valentina": { "name": "Valentina", "color": "#C4580F" },
+    "mateo": { "name": "Mateo", "color": "#0B6B47" },
+    "samuel": { "name": "Samuel", "color": "#2F6F8F" },
+    "isabela": { "name": "Isabela", "color": "#7E4A93" },
+    "bennett": { "name": "Ms. Bennett", "color": "#6B4E2E" },
+    "herrera": { "name": "Mr. Herrera", "color": "#4F5B62" },
+    "coco": { "name": "Coco", "color": "#A8692A" }
+  },
+  "lessons": [
+    { "n": 1, "id": "N1_U1_L1", "title": "Hi there!", "kind": "standard", "file": "l01.json" },
+    { "n": 2, "id": "N1_U1_L2", "title": "She is a student.", "kind": "standard" },
+    { "n": 3, "id": "N1_U1_L3", "title": "We are friends.", "kind": "standard" },
+    { "n": 4, "id": "N1_U1_L4", "title": "How's it going?", "kind": "standard" },
+    { "n": 5, "id": "N1_U1_L5", "title": "Mateo is cool!", "kind": "standard" },
+    { "n": 6, "id": "N1_U1_L6", "title": "I'm not ready!", "kind": "standard" },
+    { "n": 7, "id": "N1_U1_L7", "title": "What's your address?", "kind": "standard" },
+    { "n": 8, "id": "N1_U1_L8", "title": "Call me!", "kind": "standard" },
+    { "n": 9, "id": "N1_U1_L9", "title": "A, B, C…", "kind": "standard" },
+    { "n": 10, "id": "N1_U1_L10", "title": "This is my family", "kind": "standard" },
+    { "n": 11, "id": "N1_U1_L11", "title": "First day of class", "kind": "standard" },
+    { "n": 12, "id": "N1_U1_L12", "title": "When is your birthday?", "kind": "standard" },
+    { "n": 13, "id": "N1_U1_L13", "title": "A surprise party", "kind": "standard" },
+    { "n": 14, "id": "N1_U1_L14", "title": "Meet Ms. Bennett", "kind": "standard" },
+    { "n": 15, "id": "N1_U1_L15", "title": "You're invited!", "kind": "standard" },
+    { "n": 16, "id": "N1_U1_L16", "title": "Sunny or rainy?", "kind": "standard" },
+    { "n": 17, "id": "N1_U1_L17", "title": "This or that?", "kind": "standard" },
+    { "n": 18, "id": "N1_U1_L18", "title": "Let's review!", "kind": "review" },
+    { "n": 19, "id": "N1_U1_L19", "title": "Unit Test", "kind": "test" }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "N1_U1_L1",
+  "n": 1,
+  "kind": "standard",
+  "title": "Hi there!",
+  "cover": "N1_U1_L1_cover_01",
+  "coverAlt": "Valentina and Mateo wave hello on a sunny campus.",
+  "canDo": ["I can greet my friends and family.", "I can say hello to people at work."],
+  "learningPoints": [
+    {
+      "title": "Formal and informal greetings",
+      "explain_es": "Con amigos y familia usamos saludos informales: *Hi!*, *Hey!*, *What's up?* Con profesores, jefes o personas que no conocemos usamos saludos formales según la hora: *Good morning*, *Good afternoon*, *Good evening*.",
+      "examples": [
+        { "en": "Hi!", "audio": "N1_U1_L1_lp_01", "es": "informal" },
+        { "en": "Hey!", "audio": "N1_U1_L1_lp_02", "es": "informal" },
+        { "en": "What's up?", "audio": "N1_U1_L1_lp_03", "es": "informal" },
+        { "en": "Good morning.", "audio": "N1_U1_L1_lp_04", "es": "formal, hasta las 12:00" },
+        { "en": "Good afternoon.", "audio": "N1_U1_L1_lp_05", "es": "formal, de 12:00 a 6:00 p.m." },
+        { "en": "Good evening.", "audio": "N1_U1_L1_lp_06", "es": "formal, desde las 6:00 p.m." }
+      ],
+      "note_es": "*Good night* no es un saludo para llegar: se usa para despedirse en la noche o antes de dormir."
+    }
+  ],
+  "targetWords": [
+    { "id": "morning", "word": "morning", "def": "the first part of the day", "example": "Good morning, Ms. Bennett!", "es": "la mañana", "img": "N1_U1_L1_word_01", "audio": "N1_U1_L1_word_01", "audioEx": "N1_U1_L1_sent_01" },
+    { "id": "afternoon", "word": "afternoon", "def": "the part of the day after 12:00", "example": "Good afternoon, Mr. Herrera.", "es": "la tarde", "img": "N1_U1_L1_word_02", "audio": "N1_U1_L1_word_02", "audioEx": "N1_U1_L1_sent_02" },
+    { "id": "evening", "word": "evening", "def": "the part of the day after 6:00 p.m.", "example": "Good evening, everyone.", "es": "la noche (al llegar)", "img": "N1_U1_L1_word_03", "audio": "N1_U1_L1_word_03", "audioEx": "N1_U1_L1_sent_03" },
+    { "id": "night", "word": "night", "def": "the dark part of the day, when people sleep", "example": "Good night, Mom!", "es": "la noche (al despedirse)", "img": "N1_U1_L1_word_04", "audio": "N1_U1_L1_word_04", "audioEx": "N1_U1_L1_sent_04" },
+    { "id": "hey", "word": "Hey!", "def": "an informal word to say hello", "example": "Hey, Mateo!", "es": "¡Hola! ¡Oye!", "img": "N1_U1_L1_word_05", "audio": "N1_U1_L1_word_05", "audioEx": "N1_U1_L1_sent_05" },
+    { "id": "whatsup", "word": "What's up?", "def": "an informal way to ask \"How are you?\"", "example": "Hey! What's up?", "es": "¿Qué más?", "img": "N1_U1_L1_word_06", "audio": "N1_U1_L1_word_06", "audioEx": "N1_U1_L1_sent_06" }
+  ],
+  "exercises": [
+    { "type": "vocab_check", "skill": "vocabulary",
+      "instr": "Which words do you know?", "instr_es": "Marca las palabras que ya conoces. Toca ▶ para escuchar." },
+
+    { "type": "dialogue", "skill": "listening",
+      "instr": "Watch and listen: on campus, in the morning.", "instr_es": "Mira y escucha: en el campus, por la mañana.",
+      "scene": "N1_U1_L1_scene_01", "alt": "Mateo and Valentina greet each other on campus in the morning.",
+      "audio": "N1_U1_L1_dlg_01",
+      "lines": [
+        { "who": "mateo", "text": "Hey, Valentina!", "gesture": "wave" },
+        { "who": "valentina", "text": "Hi, Mateo! What's up?", "gesture": "smile" },
+        { "who": "mateo", "text": "Not much. And you?" },
+        { "who": "valentina", "text": "I'm good, thanks." }
+      ],
+      "questions": [
+        { "q": "Valentina and Mateo are…", "options": ["friends", "teacher and student", "at work"], "answer": 0,
+          "why_es": "Se saludan con *Hey* y *What's up?*: son amigos.", "hint_es": "¿Qué saludo usa Mateo: formal o informal?" },
+        { "q": "What does Mateo say first?", "options": ["Good morning!", "Hey, Valentina!", "Good night!"], "answer": 1,
+          "why_es": "Mateo empieza con *Hey, Valentina!*, un saludo informal entre amigos.", "hint_es": "Escucha otra vez la primera frase." }
+      ] },
+
+    { "type": "dialogue", "skill": "listening",
+      "instr": "Watch and listen: at the library, in the afternoon.", "instr_es": "Mira y escucha: en la biblioteca, por la tarde.",
+      "scene": "N1_U1_L1_scene_02", "alt": "Valentina greets Mr. Herrera at the library desk in the afternoon.",
+      "audio": "N1_U1_L1_dlg_02",
+      "lines": [
+        { "who": "valentina", "text": "Good afternoon, Mr. Herrera.", "gesture": "smile" },
+        { "who": "herrera", "text": "Good afternoon, Valentina. How are you?" },
+        { "who": "valentina", "text": "I'm fine, thank you. And you?" },
+        { "who": "herrera", "text": "Very well, thank you.", "gesture": "smile" }
+      ],
+      "questions": [
+        { "q": "Valentina and Mr. Herrera are…", "options": ["friends", "at work", "at home"], "answer": 1,
+          "why_es": "Están en la biblioteca, donde Valentina trabaja; por eso dicen *Good afternoon* y no *Hey*.", "hint_es": "Mira dónde están y cómo se saludan." },
+        { "q": "What time of day is it?", "options": ["morning", "afternoon", "night"], "answer": 1,
+          "why_es": "Los dos dicen *Good afternoon*: es por la tarde.", "hint_es": "¿Qué saludo usan los dos?" }
+      ] },
+
+    { "type": "image_choice", "skill": "vocabulary",
+      "instr": "Look at the picture. Choose the greeting.", "instr_es": "Mira la imagen. Elige el saludo.",
+      "items": [
+        { "img": "N1_U1_L1_opt_01", "alt": "A campus at sunrise.", "options": ["Good morning!", "Good afternoon!", "Good night!"], "answer": 0,
+          "why_es": "Es temprano y sale el sol: se saluda con *Good morning*.", "hint_es": "Mira el sol: ¿está saliendo o se está ocultando?" },
+        { "img": "N1_U1_L1_opt_02", "alt": "Samuel yawns in his pajamas at night.", "options": ["Good morning!", "Good afternoon!", "Good night!"], "answer": 2,
+          "why_es": "Samuel se va a dormir: se dice *Good night*.", "hint_es": "¿Qué hace Samuel? Mira la ventana." },
+        { "img": "N1_U1_L1_opt_03", "alt": "Valentina arrives at the library desk in the afternoon.", "options": ["Hey! What's up?", "Good afternoon, Mr. Herrera.", "Good night, Mr. Herrera."], "answer": 1,
+          "why_es": "Mr. Herrera es su jefe y es de tarde: saludo formal, *Good afternoon*.", "hint_es": "¿Es un amigo o su jefe? ¿Qué hora del día es?" },
+        { "img": "N1_U1_L1_opt_04", "alt": "Mateo waves to Samuel on the street.", "options": ["Good evening, sir.", "Good night!", "Hey! What's up?"], "answer": 2,
+          "why_es": "Son amigos en la calle: saludo informal, *Hey! What's up?*", "hint_es": "Entre amigos, ¿formal o informal?" },
+        { "img": "N1_U1_L1_opt_05", "alt": "Ms. Bennett smiles at a student in the morning.", "options": ["Good night, Ms. Bennett.", "Good morning, Ms. Bennett.", "What's up, Bennett?"], "answer": 1,
+          "why_es": "A una profesora, por la mañana, se le dice *Good morning, Ms. Bennett*.", "hint_es": "Es una profesora y es de mañana." },
+        { "img": "N1_U1_L1_opt_06", "alt": "Valentina comes home at sunset; Samuel and Coco say hello.", "options": ["Good morning!", "Good evening!", "Good night!"], "answer": 1,
+          "why_es": "Valentina llega a casa al anochecer: para saludar al llegar se usa *Good evening*. *Good night* es para despedirse.", "hint_es": "Ella llega, no se va a dormir." }
+      ] },
+
+    { "type": "listen_choose", "skill": "listening",
+      "instr": "Listen and choose.", "instr_es": "Escucha y elige la respuesta.",
+      "items": [
+        { "audio": "N1_U1_L1_lst_01", "q": "Is it formal or informal?", "options": ["formal", "informal"], "answer": 0,
+          "why_es": "*Good evening, Ms. Bennett* es formal: saluda a una profesora.", "hint_es": "¿A quién saluda?" },
+        { "audio": "N1_U1_L1_lst_02", "q": "Is it formal or informal?", "options": ["formal", "informal"], "answer": 1,
+          "why_es": "*Hey* y *What's up?* son informales.", "hint_es": "Escucha la primera palabra." },
+        { "audio": "N1_U1_L1_lst_03", "q": "What time of day is it?", "options": ["morning", "afternoon", "night"], "answer": 0,
+          "why_es": "Dice *Good morning*: es por la mañana.", "hint_es": "Escucha la palabra después de *Good*." },
+        { "audio": "N1_U1_L1_lst_04", "q": "Is it formal or informal?", "options": ["formal", "informal"], "answer": 1,
+          "why_es": "*Hi* es un saludo informal, para amigos.", "hint_es": "¿Dice *Good…* o *Hi*?" },
+        { "audio": "N1_U1_L1_lst_05", "q": "Hello or goodbye?", "options": ["hello", "goodbye"], "answer": 1,
+          "why_es": "*Good night* es para despedirse o ir a dormir.", "hint_es": "¿Se usa *Good night* al llegar o al irse?" }
+      ] },
+
+    { "type": "dictation", "skill": "listening",
+      "instr": "Listen and write the missing word.", "instr_es": "Escucha y escribe la palabra que falta.",
+      "items": [
+        { "audio": "N1_U1_L1_dct_01", "text": "Good ___, Valentina.", "answer": "morning", "hint_es": "La primera parte del día." },
+        { "audio": "N1_U1_L1_dct_02", "text": "Good ___, Ms. Bennett.", "answer": "afternoon", "hint_es": "Empieza con *after*." },
+        { "audio": "N1_U1_L1_dct_03", "text": "Good ___, Mr. Herrera.", "answer": "evening", "hint_es": "Se usa al llegar, después de las 6:00 p.m." },
+        { "audio": "N1_U1_L1_dct_04", "text": "Good ___, Samuel.", "answer": "night", "hint_es": "Se usa para despedirse antes de dormir." },
+        { "audio": "N1_U1_L1_dct_05", "text": "Hey, Isabela! What's ___?", "answer": "up", "hint_es": "Es una palabra de dos letras." }
+      ] },
+
+    { "type": "word_order", "skill": "grammar",
+      "instr": "Put the words in order.", "instr_es": "Ordena las palabras para formar la frase.",
+      "items": [
+        { "tiles": ["up?", "Hey,", "what's"], "answer": "Hey, what's up?", "hint_es": "Empieza con el saludo informal." },
+        { "tiles": ["morning,", "Good", "Ms. Bennett."], "answer": "Good morning, Ms. Bennett.", "hint_es": "Primero *Good*, luego la hora del día y al final el nombre." },
+        { "tiles": ["you.", "fine,", "I'm", "thank"], "answer": "I'm fine, thank you.", "hint_es": "Empieza con *I'm*." },
+        { "tiles": ["are", "How", "you?"], "answer": "How are you?", "hint_es": "Las preguntas empiezan con *How*." }
+      ] },
+
+    { "type": "s11_match", "skill": "vocabulary",
+      "items": [
+        { "words": ["morning", "night", "teacher", "library", "friend", "evening", "afternoon"],
+          "descriptions": [
+            "You sleep at this time.",
+            "This person gives classes at a school.",
+            "You can read and borrow books here.",
+            "This is the first part of the day.",
+            "You say \"Hey!\" to this person."
+          ],
+          "answers": [1, 2, 3, 0, 4],
+          "hint_es": "Lee cada descripción y busca la palabra. Dos palabras no se usan." }
+      ] },
+
+    { "type": "s11_notice", "skill": "reading",
+      "items": [
+        { "notice": "QUIET, PLEASE.\nReturn books here.", "options": ["in a library", "in a kitchen", "at a bus stop"], "answer": 0,
+          "why_es": "Silencio y libros: es una biblioteca.", "hint_es": "¿Dónde hay libros y se pide silencio?" },
+        { "notice": "Good morning, class!\nToday: Unit 1, page 5.", "options": ["in a hospital", "in a classroom", "in a supermarket"], "answer": 1,
+          "why_es": "*Class*, *Unit 1* y *page 5* son palabras de un salón de clase.", "hint_es": "¿Quién dice *class*?" },
+        { "notice": "Welcome!\nBreakfast: 6:00 a.m. to 9:00 a.m.", "options": ["in a bank", "in a library", "in a hotel"], "answer": 2,
+          "why_es": "Un aviso de bienvenida con horario de desayuno está en un hotel.", "hint_es": "*Breakfast* es el desayuno." }
+      ] },
+
+    { "type": "s11_conversation", "skill": "reading",
+      "items": [
+        { "who": "herrera", "say": "Good morning, Valentina.", "options": ["Good morning, Mr. Herrera.", "Good night, Mr. Herrera.", "See you."], "answer": 0,
+          "why_es": "A un saludo se responde con el mismo saludo: *Good morning*.", "hint_es": "Responde con la misma hora del día." },
+        { "who": "mateo", "say": "Hey! What's up?", "options": ["Good evening, sir.", "Not much.", "I'm a student."], "answer": 1,
+          "why_es": "*Not much* es la respuesta natural a *What's up?*", "hint_es": "Mateo es un amigo: respuesta informal." },
+        { "who": "bennett", "say": "How are you?", "options": ["I'm Samuel.", "Yes, I am.", "I'm fine, thank you."], "answer": 2,
+          "why_es": "A *How are you?* se responde cómo estás: *I'm fine, thank you*.", "hint_es": "Te preguntan cómo estás, no tu nombre." }
+      ] },
+
+    { "type": "pronunciation", "skill": "pronunciation",
+      "instr": "Listen. Then say it.", "instr_es": "Escucha el modelo y repite la frase.",
+      "items": [
+        { "text": "Good morning, Ms. Bennett.", "audio": "N1_U1_L1_pron_01" },
+        { "text": "Good afternoon, Mr. Herrera.", "audio": "N1_U1_L1_pron_02" },
+        { "text": "Good evening, everyone.", "audio": "N1_U1_L1_pron_03" },
+        { "text": "Good night, Mom!", "audio": "N1_U1_L1_pron_04" },
+        { "text": "Hey, Mateo! What's up?", "audio": "N1_U1_L1_pron_05" },
+        { "text": "I'm fine, thank you. And you?", "audio": "N1_U1_L1_pron_06" }
+      ] },
+
+    { "type": "speaking", "skill": "speaking",
+      "instr": "A day at the library", "instr_es": "Un día en la biblioteca: eres el asistente nuevo. Elige o di tu respuesta.",
+      "scene": "N1_U1_L1_scene_03", "alt": "Mr. Herrera smiles and waves from the library desk in the morning.",
+      "intro_es": "Saluda según la hora y según la persona: formal con tu jefe, informal con un amigo.",
+      "start": "t1",
+      "nodes": [
+        { "id": "t1", "time": "9:00 a.m.", "who": "herrera", "audio": "N1_U1_L1_spk_01", "text": "Good morning! How are you?",
+          "options": [
+            { "text": "Hey! What's up?", "reply": { "who": "herrera", "audio": "N1_U1_L1_spk_03", "text": "Oh, hello." },
+              "fb_es": "Con un jefe o un profesor se usa *Good morning*." },
+            { "text": "Good morning, Mr. Herrera. I'm fine, thank you.", "ok": true, "next": "t2",
+              "reply": { "who": "herrera", "audio": "N1_U1_L1_spk_02", "text": "Very good. Welcome!" },
+              "fb_es": "¡Bien! Saludo formal y a la hora correcta." },
+            { "text": "Good night, Mr. Herrera.", "reply": { "who": "herrera", "audio": "N1_U1_L1_spk_04", "text": "Night? It's nine a.m.!" },
+              "fb_es": "*Good night* es para despedirse en la noche." }
+          ] },
+        { "id": "t2", "time": "10:30 a.m. · Llega Mateo", "who": "mateo", "audio": "N1_U1_L1_spk_05", "text": "Hey! What's up?",
+          "options": [
+            { "text": "Good afternoon, sir.", "reply": { "who": "mateo", "audio": "N1_U1_L1_spk_07", "text": "Wow, so formal!" },
+              "fb_es": "Con un amigo se responde de forma informal." },
+            { "text": "Good evening, Mr. Vargas.", "reply": { "who": "mateo", "audio": "N1_U1_L1_spk_07", "text": "Wow, so formal!" },
+              "fb_es": "Con un amigo se responde de forma informal." },
+            { "text": "Not much. And you?", "ok": true, "next": "t3",
+              "reply": { "who": "mateo", "audio": "N1_U1_L1_spk_06", "text": "Cool! See you later." },
+              "fb_es": "¡Perfecto! Respuesta informal para un amigo." }
+          ] },
+        { "id": "t3", "time": "8:00 p.m.", "who": "herrera", "audio": "N1_U1_L1_spk_08", "text": "It's eight p.m. Time to go home.",
+          "options": [
+            { "text": "Good night, Mr. Herrera. See you tomorrow.", "ok": true, "next": "end",
+              "reply": { "who": "herrera", "audio": "N1_U1_L1_spk_09", "text": "Good night! See you tomorrow." },
+              "fb_es": "¡Muy bien! De noche, al irte, se dice *Good night*." },
+            { "text": "Good morning, Mr. Herrera.", "reply": { "who": "herrera", "audio": "N1_U1_L1_spk_10", "text": "Good morning? It's eight p.m.!" },
+              "fb_es": "Son las 8:00 p.m. y te vas: se dice *Good night*." },
+            { "text": "Hey! What's up?", "reply": { "who": "herrera", "audio": "N1_U1_L1_spk_03", "text": "Oh, hello." },
+              "fb_es": "Con tu jefe usa un saludo formal, y al irte de noche, *Good night*." }
+          ] }
+      ],
+      "end_es": "Criterios: saludo adecuado a la hora, registro adecuado a la persona (formal con tu jefe, informal con un amigo) y respuesta completa.",
+      "hint_es": "Piensa en la hora del día y en quién te habla." }
+  ]
+}

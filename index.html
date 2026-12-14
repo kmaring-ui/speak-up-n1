@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Speak Up! · Nivel 1</title>
+<meta name="claude:search" content="App para aprender inglés de nivel A1 con lecciones, palabras con audio, diálogos ilustrados y ejercicios interactivos, incluidos ejercicios tipo prueba Saber 11. El estudiante escucha, elige, escribe, ordena palabras, practica pronunciación y conversa, y recibe estrellas, puntos y un certificado. Diseño verde y naranja sobre fondo crema.">
+
+<meta name="description" content="Speak Up! Inglés para universidad y colegio. Nivel 1 (A1).">
+<meta name="theme-color" content="#0B6B47">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="img/brand/icon-192.png">
+<link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="bar" class="bar">
+  <button id="back" class="ib" aria-label="Volver" hidden><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <a href="#/" class="brand" aria-label="Inicio"><img src="img/brand/icon-192.png" alt=""><span>Speak <b>Up!</b></span></a>
+  <span id="pts" class="pts" title="Puntos"></span>
+  <button id="menuBtn" class="ib" aria-label="Menú"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+<nav id="menu" class="menu" hidden>
+  <a href="#/">Mi nivel</a>
+  <a href="#/glossary">Glosario (Abc)</a>
+  <a href="#/progress">Mi progreso</a>
+  <a href="#/settings">Ajustes</a>
+</nav>
+<main id="app" tabindex="-1"></main>
+<div id="sheet" class="sheet" hidden role="dialog" aria-live="polite"></div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<noscript>Speak Up! necesita JavaScript.</noscript>
+<script src="app.js"></script>
+</body>
+</html>

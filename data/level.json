@@ -1,0 +1,10 @@
+{
+  "level": 1,
+  "title": "Nivel 1",
+  "cefr": "A1",
+  "sub": "A1.1",
+  "version": "1.0.0",
+  "units": [
+    { "id": "u1", "title": "Nice to meet you!", "lessons": 19 }
+  ]
+}

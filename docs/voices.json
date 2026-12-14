@@ -1,0 +1,14 @@
+{
+  "_note": "Propuesta v0.1, pendiente de aprobación. Voces del catálogo English (US) de Google AI Studio (Playground > Generate speech), consultado el 2026-11-16. La descripción y el tono son los que muestra AI Studio. Una vez aprobadas, cada personaje usa siempre la misma voz.",
+  "defaultStyle": "Speak clearly at a slightly slow pace, friendly tone, for A1 learners of English.",
+  "voices": [
+    {"id": "narrator", "character": "Narradora (palabras, oraciones, dictados, instrucciones)", "sex": "F", "age": "adulta", "voice": "Lora", "aiStudio": "Clear and friendly · Medium pitch", "traits": "neutra, clara, modelo de pronunciación"},
+    {"id": "narrator_m", "character": "Narrador (segundo modelo de pronunciación y escucha)", "sex": "M", "age": "adulto", "voice": "Koda", "aiStudio": "Direct and helpful · Medium-low pitch", "traits": "neutro, claro"},
+    {"id": "valentina", "character": "Valentina Rojas", "sex": "F", "age": 19, "voice": "Fola", "aiStudio": "Clear and friendly · Medium pitch", "traits": "joven, cálida, animada"},
+    {"id": "mateo", "character": "Mateo Vargas", "sex": "M", "age": 20, "voice": "Gero", "aiStudio": "Clear and friendly · Low pitch", "traits": "joven, relajado, amable"},
+    {"id": "samuel", "character": "Samuel Rojas", "sex": "M", "age": 16, "voice": "Zeno", "aiStudio": "Cool and confident · Medium-high pitch", "traits": "adolescente, tono más agudo"},
+    {"id": "isabela", "character": "Isabela Quispe", "sex": "F", "age": 16, "voice": "Veda", "aiStudio": "Warm and approachable · High pitch", "traits": "adolescente, dulce, tono agudo"},
+    {"id": "ms_bennett", "character": "Ms. Bennett", "sex": "F", "age": 38, "voice": "Tari", "aiStudio": "Confident and clear · Medium pitch", "traits": "profesora, segura, articulada"},
+    {"id": "mr_herrera", "character": "Mr. Herrera", "sex": "M", "age": 52, "voice": "Cruz", "aiStudio": "Poised and professional · Deep pitch", "traits": "mayor, formal, voz grave"}
+  ]
+}
