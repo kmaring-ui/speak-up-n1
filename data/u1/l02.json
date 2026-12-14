@@ -1,0 +1,213 @@
+{
+  "id": "N1_U1_L2",
+  "n": 2,
+  "kind": "standard",
+  "title": "She is a student.",
+  "cover": "N1_U1_L2_cover_01",
+  "coverAlt": "Samuel hugs his dog Coco in the park while Isabela waves.",
+  "canDo": ["I can introduce a friend or a colleague.", "I can talk about people and pets with he, she and it."],
+  "learningPoints": [
+    {
+      "title": "The verb to be: I am, he is, she is, it is",
+      "explain_es": "Con *I* usamos *am*; con *he*, *she* e *it* usamos *is*. *He* es un hombre o un niño, *she* es una mujer o una niña, e *it* es un animal o una cosa. Para presentar a alguien decimos *This is* + el nombre. Las formas cortas son *I'm*, *he's*, *she's* e *it's*.",
+      "examples": [
+        { "en": "I am Valentina.", "audio": "N1_U1_L2_lp_01", "es": "I → am" },
+        { "en": "He is a man.", "audio": "N1_U1_L2_lp_02", "es": "he → is (un hombre o un niño)" },
+        { "en": "She is a student.", "audio": "N1_U1_L2_lp_03", "es": "she → is (una mujer o una niña)" },
+        { "en": "It is a dog.", "audio": "N1_U1_L2_lp_04", "es": "it → is (un animal o una cosa)" },
+        { "en": "This is Mateo. He's my friend.", "audio": "N1_U1_L2_lp_05", "es": "presentar a un amigo" },
+        { "en": "This is Ms. Bennett. She's a teacher.", "audio": "N1_U1_L2_lp_06", "es": "presentar a una persona del trabajo o del colegio" }
+      ],
+      "note_es": "En inglés el sujeto siempre va: *She is a student*, nunca *Is a student*. Y antes de la ocupación va *a*: *He is a teacher*."
+    }
+  ],
+  "targetWords": [
+    { "id": "boy", "word": "boy", "def": "a male child", "example": "Samuel is a boy.", "es": "niño, muchacho", "img": "N1_U1_L2_word_01", "audio": "N1_U1_L2_word_01", "audioEx": "N1_U1_L2_sent_01" },
+    { "id": "youngman", "word": "young man", "def": "a man who is not old, about 18 to 30", "example": "Mateo is a young man.", "es": "hombre joven", "img": "N1_U1_L2_word_02", "audio": "N1_U1_L2_word_02", "audioEx": "N1_U1_L2_sent_02" },
+    { "id": "man", "word": "man", "def": "an adult male person", "example": "Mr. Herrera is a man.", "es": "hombre", "img": "N1_U1_L2_word_03", "audio": "N1_U1_L2_word_03", "audioEx": "N1_U1_L2_sent_03" },
+    { "id": "student", "word": "student", "def": "a person who studies at a school or university", "example": "Isabela is a student.", "es": "estudiante", "img": "N1_U1_L2_word_04", "audio": "N1_U1_L2_word_04", "audioEx": "N1_U1_L2_sent_04" },
+    { "id": "teacher", "word": "teacher", "def": "a person who gives classes", "example": "Ms. Bennett is a teacher.", "es": "profesor(a)", "img": "N1_U1_L2_word_05", "audio": "N1_U1_L2_word_05", "audioEx": "N1_U1_L2_sent_05" },
+    { "id": "baby", "word": "baby", "def": "a very young child", "example": "The baby is happy.", "es": "bebé", "img": "N1_U1_L2_word_06", "audio": "N1_U1_L2_word_06", "audioEx": "N1_U1_L2_sent_06" },
+    { "id": "dog", "word": "dog", "def": "an animal; many families have one as a pet", "example": "Coco is a dog.", "es": "perro", "img": "N1_U1_L2_word_07", "audio": "N1_U1_L2_word_07", "audioEx": "N1_U1_L2_sent_07" }
+  ],
+  "exercises": [
+    { "type": "vocab_check", "skill": "vocabulary",
+      "instr": "Which words do you know?", "instr_es": "Marca las palabras que ya conoces. Toca ▶ para escuchar." },
+
+    { "type": "dialogue", "skill": "listening",
+      "instr": "Watch and listen: at the library, in the morning.", "instr_es": "Mira y escucha: en la biblioteca, por la mañana.",
+      "scene": "N1_U1_L2_scene_01", "alt": "Valentina introduces Mateo to Mr. Herrera at the library desk.",
+      "audio": "N1_U1_L2_dlg_01",
+      "lines": [
+        { "who": "valentina", "text": "Mr. Herrera, this is Mateo. He is my friend.", "gesture": "smile" },
+        { "who": "herrera", "text": "Hello, Mateo. Nice to meet you.", "gesture": "wave" },
+        { "who": "valentina", "text": "He is a student, too." },
+        { "who": "herrera", "text": "Welcome to the library!", "gesture": "smile" }
+      ],
+      "questions": [
+        { "q": "Mateo is Valentina's…", "options": ["friend", "teacher", "dog"], "answer": 0,
+          "why_es": "Valentina dice *He is my friend*: Mateo es su amigo.", "hint_es": "Escucha la primera frase de Valentina." },
+        { "q": "Mateo is…", "options": ["a teacher", "a student", "a baby"], "answer": 1,
+          "why_es": "Valentina dice *He is a student, too*: Mateo es estudiante.", "hint_es": "Escucha la tercera frase." }
+      ] },
+
+    { "type": "dialogue", "skill": "listening",
+      "instr": "Watch and listen: at the park, in the afternoon.", "instr_es": "Mira y escucha: en el parque, por la tarde.",
+      "scene": "N1_U1_L2_scene_02", "alt": "Isabela meets Samuel, his dog Coco and Valentina in the park.",
+      "audio": "N1_U1_L2_dlg_02",
+      "lines": [
+        { "who": "isabela", "text": "Hi, Samuel! Is it your dog?", "gesture": "wave" },
+        { "who": "samuel", "text": "Yes, it is. This is Coco.", "gesture": "smile" },
+        { "who": "isabela", "text": "Hello, Coco!", "gesture": "laugh" },
+        { "who": "samuel", "text": "And this is Valentina. She is a student, too." },
+        { "who": "isabela", "text": "Hi, Valentina!", "gesture": "wave" }
+      ],
+      "questions": [
+        { "q": "Coco is…", "options": ["a baby", "a dog", "a student"], "answer": 1,
+          "why_es": "Isabela pregunta *Is it your dog?* y Samuel dice *Yes, it is. This is Coco.*", "hint_es": "Mira la imagen: ¿qué es Coco?" },
+        { "q": "Samuel says \"she\". \"She\" is…", "options": ["Isabela", "Valentina", "Coco"], "answer": 1,
+          "why_es": "Samuel dice *This is Valentina. She is a student*: *she* es Valentina.", "hint_es": "¿A quién presenta Samuel justo antes de decir *she*?" }
+      ] },
+
+    { "type": "image_choice", "skill": "vocabulary",
+      "instr": "Look at the picture. Choose the sentence.", "instr_es": "Mira la imagen. Elige la frase correcta.",
+      "items": [
+        { "img": "N1_U1_L2_opt_01", "alt": "A baby laughs in a crib.", "options": ["This is a man.", "This is a baby.", "This is a student."], "answer": 1,
+          "why_es": "Es una persona muy, muy pequeña: un bebé, *a baby*.", "hint_es": "¿Es un adulto o un niño muy pequeño?" },
+        { "img": "N1_U1_L2_opt_02", "alt": "Mr. Herrera reads a book on a park bench.", "options": ["He is a man.", "He is a boy.", "It is a man."], "answer": 0,
+          "why_es": "Mr. Herrera es un adulto: *He is a man*. *It* no se usa para personas.", "hint_es": "¿Es un niño o un adulto? ¿*He* o *it*?" },
+        { "img": "N1_U1_L2_opt_03", "alt": "Samuel walks to school with his backpack.", "options": ["She is a boy.", "He is a baby.", "He is a boy."], "answer": 2,
+          "why_es": "Samuel es un niño: *he* y *boy*.", "hint_es": "Para un niño usamos *he*." },
+        { "img": "N1_U1_L2_opt_04", "alt": "Coco sleeps on a cushion.", "options": ["It is a dog.", "She is a teacher.", "It is a baby."], "answer": 0,
+          "why_es": "Coco es un animal: *It is a dog*.", "hint_es": "Para un animal usamos *it*." },
+        { "img": "N1_U1_L2_opt_05", "alt": "Ms. Bennett teaches a class.", "options": ["He is a teacher.", "She is a teacher.", "She is a baby."], "answer": 1,
+          "why_es": "Ms. Bennett es una mujer y da clases: *She is a teacher*.", "hint_es": "¿Es un hombre o una mujer? ¿Qué hace?" },
+        { "img": "N1_U1_L2_opt_06", "alt": "Mateo carries books on campus.", "options": ["He is a baby.", "She is a young man.", "He is a young man."], "answer": 2,
+          "why_es": "Mateo es un hombre joven: *He is a young man*.", "hint_es": "Para un hombre usamos *he*." }
+      ] },
+
+    { "type": "dictation", "skill": "listening",
+      "instr": "Listen and write the missing word.", "instr_es": "Escucha y escribe la palabra que falta.",
+      "items": [
+        { "audio": "N1_U1_L2_dct_01", "text": "This ___ Mateo.", "answer": "is", "hint_es": "Es el verbo *to be* con *this*." },
+        { "audio": "N1_U1_L2_dct_02", "text": "She is a ___.", "answer": "teacher", "hint_es": "Es la persona que da clases." },
+        { "audio": "N1_U1_L2_dct_03", "text": "I ___ a student.", "answer": "am", "hint_es": "Con *I* el verbo *to be* es…" },
+        { "audio": "N1_U1_L2_lp_04", "text": "___ is a dog.", "answer": "It", "hint_es": "Para un animal usamos esta palabra." },
+        { "audio": "N1_U1_L2_dct_05", "text": "He is a young ___.", "answer": "man", "hint_es": "Un hombre joven es un *young…*" }
+      ] },
+
+    { "type": "dialogue_fill", "skill": "grammar",
+      "instr": "Complete the dialogue.", "instr_es": "Completa el diálogo con la palabra correcta.",
+      "items": [
+        { "lines": [ { "who": "isabela", "text": "Who is he?" }, { "who": "samuel", "text": "___ is my friend Mateo." } ],
+          "options": ["She", "He", "It"], "answer": 1,
+          "why_es": "Mateo es un hombre: *He is my friend Mateo*.", "hint_es": "Isabela pregunta por un hombre." },
+        { "lines": [ { "who": "mateo", "text": "Is it your dog?" }, { "who": "valentina", "text": "Yes. It ___ Coco." } ],
+          "options": ["am", "are", "is"], "answer": 2,
+          "why_es": "Con *it* usamos *is*.", "hint_es": "*He*, *she* e *it* van con la misma forma." },
+        { "lines": [ { "who": "bennett", "text": "Are you a student?" }, { "who": "samuel", "text": "Yes, I ___ a student." } ],
+          "options": ["am", "is", "are"], "answer": 0,
+          "why_es": "Con *I* usamos *am*: *I am a student*.", "hint_es": "¿Qué forma va con *I*?" },
+        { "lines": [ { "who": "valentina", "text": "Mr. Herrera, ___ is Mateo." }, { "who": "herrera", "text": "Nice to meet you, Mateo." } ],
+          "options": ["I", "this", "it"], "answer": 1,
+          "why_es": "Para presentar a alguien decimos *This is* + nombre.", "hint_es": "Valentina presenta a su amigo." },
+        { "lines": [ { "who": "herrera", "text": "Who is she?" }, { "who": "valentina", "text": "She is Isabela. She is a ___." } ],
+          "options": ["man", "student", "dog"], "answer": 1,
+          "why_es": "Isabela es una mujer joven que estudia: *a student*.", "hint_es": "*She* no puede ser *a man* ni *a dog*." }
+      ] },
+
+    { "type": "word_order", "skill": "grammar",
+      "instr": "Put the words in order.", "instr_es": "Ordena las palabras para formar la frase.",
+      "items": [
+        { "tiles": ["a", "teacher.", "She", "is"], "answer": "She is a teacher.", "hint_es": "Empieza con *She*." },
+        { "tiles": ["Mateo.", "is", "This"], "answer": "This is Mateo.", "hint_es": "Para presentar: *This is…*" },
+        { "tiles": ["dog.", "It", "a", "is"], "answer": "It is a dog.", "hint_es": "Empieza con *It*." },
+        { "tiles": ["young", "is", "man.", "a", "He"], "answer": "He is a young man.", "hint_es": "*young* va antes de *man*." }
+      ] },
+
+    { "type": "s11_match", "skill": "vocabulary",
+      "items": [
+        { "words": ["boy", "man", "baby", "teacher", "student", "dog", "library"],
+          "descriptions": [
+            "This person gives classes.",
+            "This animal is a popular pet.",
+            "This person is very, very young.",
+            "This person studies at a school or a university.",
+            "This person is an adult, not a boy."
+          ],
+          "answers": [3, 5, 2, 4, 1],
+          "hint_es": "Lee cada descripción y busca la palabra. Dos palabras no se usan." }
+      ] },
+
+    { "type": "s11_notice", "skill": "reading",
+      "items": [
+        { "notice": "PLAY AREA\nFor children under 10", "options": ["in a park", "in a bank", "in an office"], "answer": 0,
+          "why_es": "Un área de juegos para niños está en un parque.", "hint_es": "*Play* es jugar. ¿Dónde juegan los niños?" },
+        { "notice": "BABY CHANGING ROOM", "options": ["in a classroom", "in a shopping mall", "at a bus stop"], "answer": 1,
+          "why_es": "Los centros comerciales tienen un cuarto para cambiar al bebé.", "hint_es": "¿Dónde hay baños con espacio para bebés?" },
+        { "notice": "TEACHERS ONLY\nStudents, please knock.", "options": ["in a hospital", "in a supermarket", "in a school"], "answer": 2,
+          "why_es": "*Teachers* y *students* están en un colegio.", "hint_es": "¿Dónde hay profesores y estudiantes?" }
+      ] },
+
+    { "type": "s11_conversation", "skill": "reading",
+      "items": [
+        { "who": "isabela", "say": "Who is he?", "options": ["She is a teacher.", "He is my friend, Mateo.", "It is a dog."], "answer": 1,
+          "why_es": "La pregunta usa *he*: la respuesta habla de un hombre, *He is my friend, Mateo*.", "hint_es": "Responde con *he*." },
+        { "who": "bennett", "say": "Is Valentina a student?", "options": ["Yes, she is.", "Yes, he is.", "Yes, I am."], "answer": 0,
+          "why_es": "Valentina es una mujer: *Yes, she is*.", "hint_es": "¿Valentina es *he* o *she*?" },
+        { "who": "mateo", "say": "Is it your dog?", "options": ["Yes, I'm a student.", "No, she is.", "Yes, it's Coco."], "answer": 2,
+          "why_es": "Preguntan por un perro: *Yes, it's Coco*.", "hint_es": "Para un animal usamos *it*." }
+      ] },
+
+    { "type": "pronunciation", "skill": "pronunciation",
+      "instr": "Listen. Then say it.", "instr_es": "Escucha el modelo y repite la frase.",
+      "items": [
+        { "text": "I'm a student.", "audio": "N1_U1_L2_pron_01" },
+        { "text": "She's a teacher.", "audio": "N1_U1_L2_pron_02" },
+        { "text": "He's a young man.", "audio": "N1_U1_L2_pron_03" },
+        { "text": "It's a dog.", "audio": "N1_U1_L2_pron_04" },
+        { "text": "This is Mateo. He's my friend.", "audio": "N1_U1_L2_pron_05" },
+        { "text": "Isabela is a student.", "audio": "N1_U1_L2_pron_06" }
+      ] },
+
+    { "type": "speaking", "skill": "speaking",
+      "instr": "Open day at school", "instr_es": "Día de puertas abiertas en el colegio: presentas a tu amigo Samuel a Ms. Bennett. Elige o di tu respuesta.",
+      "scene": "N1_U1_L2_scene_03", "alt": "Ms. Bennett smiles at Samuel in the school hallway; Coco is at the door.",
+      "intro_es": "Usa *I'm* para hablar de ti, *he* o *she* para otras personas e *it* para un animal.",
+      "start": "t1",
+      "nodes": [
+        { "id": "t1", "who": "bennett", "audio": "N1_U1_L2_spk_01", "text": "Hello! I'm Ms. Bennett. I'm a teacher here.",
+          "options": [
+            { "text": "Hello, Ms. Bennett. I'm a student.", "ok": true, "next": "t2",
+              "reply": { "who": "bennett", "audio": "N1_U1_L2_spk_02", "text": "Nice to meet you!" },
+              "fb_es": "¡Bien! Para hablar de ti usas *I'm*." },
+            { "text": "Hello. She is a student.", "reply": { "who": "bennett", "audio": "N1_U1_L2_spk_03", "text": "She? Who is she?" },
+              "fb_es": "Para hablar de ti usa *I'm*, no *she*." },
+            { "text": "Hi! It is a teacher.", "reply": { "who": "bennett", "audio": "N1_U1_L2_spk_04", "text": "It? I'm a person!" },
+              "fb_es": "*It* es para animales y cosas, no para personas." }
+          ] },
+        { "id": "t2", "who": "bennett", "audio": "N1_U1_L2_spk_05", "text": "And who is he?",
+          "options": [
+            { "text": "She is Samuel.", "reply": { "who": "bennett", "audio": "N1_U1_L2_spk_07", "text": "She? Samuel is a boy!" },
+              "fb_es": "Samuel es un niño: usa *he*." },
+            { "text": "This is Samuel. He's my friend.", "ok": true, "next": "t3",
+              "reply": { "who": "bennett", "audio": "N1_U1_L2_spk_06", "text": "Hello, Samuel! Nice to meet you." },
+              "fb_es": "¡Muy bien! *This is* para presentar y *he* para un niño." },
+            { "text": "It is Samuel.", "reply": { "who": "bennett", "audio": "N1_U1_L2_spk_08", "text": "It? Samuel is a person!" },
+              "fb_es": "*It* es para animales y cosas. Samuel es *he*." }
+          ] },
+        { "id": "t3", "time": "Llega Coco", "who": "bennett", "audio": "N1_U1_L2_spk_09", "text": "Oh! And what is it?",
+          "options": [
+            { "text": "He is a baby.", "reply": { "who": "bennett", "audio": "N1_U1_L2_spk_11", "text": "A baby? No, it's a dog!" },
+              "fb_es": "Coco es un perro: *It's a dog*." },
+            { "text": "I'm a dog.", "reply": { "who": "bennett", "audio": "N1_U1_L2_spk_12", "text": "You? Ha ha! No, you're a student!" },
+              "fb_es": "*I'm* habla de ti. Para Coco usa *it*." },
+            { "text": "It's a dog. It's Coco.", "ok": true, "next": "end",
+              "reply": { "who": "bennett", "audio": "N1_U1_L2_spk_10", "text": "Hello, Coco! Welcome!" },
+              "fb_es": "¡Perfecto! Para un animal se usa *it*." }
+          ] }
+      ],
+      "end_es": "Criterios: usar *I'm* para hablar de ti, *he* o *she* para presentar a otra persona, *it* para un animal, y *This is* para presentar.",
+      "hint_es": "Piensa: ¿hablas de ti, de una persona o de un animal?" }
+  ]
+}

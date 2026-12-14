@@ -1,9 +1,9 @@
 /* Speak Up! · service worker. Cambia VERSION en cada publicación: la app muestra "Nueva versión disponible". */
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const CORE = `su-core-${VERSION}`, DATA = 'su-data', MEDIA = 'su-media';
 const SHELL = ['./', 'index.html', 'app.css', 'app.js', 'manifest.json',
   'img/brand/logo.png', 'img/brand/icon-192.png', 'img/brand/icon-512.png',
-  'data/level.json', 'data/u1/unit.json', 'data/u1/l01.json'];
+  'data/level.json', 'data/u1/unit.json', 'data/u1/l01.json', 'data/u1/l02.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CORE).then(c => c.addAll(SHELL)));

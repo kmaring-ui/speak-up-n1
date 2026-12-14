@@ -13,7 +13,7 @@
   },
   "lessons": [
     { "n": 1, "id": "N1_U1_L1", "title": "Hi there!", "kind": "standard", "file": "l01.json" },
-    { "n": 2, "id": "N1_U1_L2", "title": "She is a student.", "kind": "standard" },
+    { "n": 2, "id": "N1_U1_L2", "title": "She is a student.", "kind": "standard", "file": "l02.json" },
     { "n": 3, "id": "N1_U1_L3", "title": "We are friends.", "kind": "standard" },
     { "n": 4, "id": "N1_U1_L4", "title": "How's it going?", "kind": "standard" },
     { "n": 5, "id": "N1_U1_L5", "title": "Mateo is cool!", "kind": "standard" },
